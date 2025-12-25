@@ -109,6 +109,13 @@ particlesJS('particles-js',
         "opacity": 8,
         "speed": 3
       },
+      "line_linked": {
+      "enable": true,
+      "distance": 150,
+      "color": "#FFAC00",
+      "opacity": 0.4,
+      "width": 1
+    },
       "repulse": {
         "distance": 200,
         "duration": 0.4
@@ -121,7 +128,8 @@ particlesJS('particles-js',
       }
     }
   },
-  "retina_detect": true
+  "retina_detect": false
+    "particles_nb": 4
 }
 
 );
