@@ -1,4 +1,4 @@
-
+# code of app.js
 var config = { 
   "particles": {
     "number": {
