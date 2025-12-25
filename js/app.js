@@ -1,19 +1,5 @@
-/* -----------------------------------------------
-/* How to use? : Check the GitHub README
-/* ----------------------------------------------- */
-
-/* To load a config file (particles.json) you need to host this demo (MAMP/WAMP/local)... */
-/*
-particlesJS.load('particles-js', 'particles.json', function() {
-  console.log('particles.js loaded - callback');
-});
-*/
-
-/* Otherwise just put the config content (json): */
-
-particlesJS('particles-js',
-  
-  {
+# code of app.js
+var config = { 
   "particles": {
     "number": {
       "value": 20,
@@ -29,7 +15,7 @@ particlesJS('particles-js',
       "type": "circle",
       "stroke": {
         "width": 0,
-        "color": "#FFAC00"
+        "color": "#FFAC00" 
       },
       "polygon": {
         "nb_sides": 3
@@ -106,7 +92,7 @@ particlesJS('particles-js',
         "distance": 400,
         "size": 40,
         "duration": 2,
-        "opacity": 8,
+        "opacity": 8,  
         "speed": 3
       },
       "repulse": {
@@ -124,4 +110,5 @@ particlesJS('particles-js',
   "retina_detect": true
 }
 
-);
+
+particlesJS('particles-js', config);
